@@ -1,0 +1,37 @@
+schema: paperclip/v1
+
+company:
+  slug: artstroy
+  adapter: claude_local
+
+inputs:
+  env:
+    # Image generation
+    - GEMINI_API_KEY
+
+    # Web research (Exa Search)
+    - EXA_API_KEY
+
+    # GitHub API (PR creation, issues, code review)
+    - GH_TOKEN
+
+    # SEO keyword research (DataForSEO)
+    - DATAFORSEO_LOGIN
+    - DATAFORSEO_PASSWORD
+
+    # Analytics
+    - PLAUSIBLE_API_KEY
+    # Alternative: GA4_KEY
+
+    # Infrastructure (Hetzner Cloud API)
+    - HETZNER_TOKEN
+
+    # Deployment (SSH key for Hetzner server)
+    - SSH_DEPLOY_KEY
+
+    # Newsletter (Buttondown)
+    - BUTTONDOWN_API_KEY
+
+    # Article syndication
+    - DEVTO_API_KEY
+    - HASHNODE_TOKEN
